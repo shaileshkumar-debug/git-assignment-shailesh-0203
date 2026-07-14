@@ -5,7 +5,14 @@ function log_message() {
 }
 
 function calculate_sum() {
+    # Added comment for sum
     local a=$1
     local b=$2
     echo $((a + b))
+}
+
+function multiply() {
+    local a=$1
+    local b=$2
+    echo $((a * b))
 }
